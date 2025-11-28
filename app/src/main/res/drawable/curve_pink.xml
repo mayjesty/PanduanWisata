@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#F8BBD0" /> <!-- Pink muda -->
+    <corners android:bottomLeftRadius="80dp" android:bottomRightRadius="80dp" />
+</shape>

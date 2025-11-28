@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema utama DayNight agar bisa support light & dark mode -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Warna primer -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Warna background -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+
+        <!-- Warna teks utama -->
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+
+        <!-- Menambahkan style untuk BottomNavigationView -->
+        <item name="bottomNavigationStyle">@style/BottomNavigationTextStyle</item>
+    </style>
+
+    <!-- Style untuk BottomNavigationView -->
+    <style name="BottomNavigationTextStyle" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textSize">14sp</item> <!-- Ukuran teks BottomNavigationView -->
+        <item name="android:textColor">@android:color/black</item> <!-- Warna teks item -->
+    </style>
+
+</resources>

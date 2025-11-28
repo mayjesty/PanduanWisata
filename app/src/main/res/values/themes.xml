@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.PanduanWisata" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Definisi background -->
+        <item name="android:colorBackground">@color/white</item>
+
+        <!-- Warna text utama -->
+        <item name="android:textColorPrimary">@color/black</item>
+
+        <!-- Warna lainnya -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorSecondary">@color/purple_200</item>
+    </style>
+
+    <style name="Theme.PanduanWisata" parent="Base.Theme.PanduanWisata" />
+
+</resources>
